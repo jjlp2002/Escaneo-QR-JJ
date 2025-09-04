@@ -64,7 +64,7 @@ class App:
             
             sender = "jjoselopezp@unimonserrate.edu.co"
             receiver = self.usuario_correo
-            sender_password = "drcb tuzy dicx wyve"
+            sender_password = "*********"
 
             if self.enviar_token(sender, sender_password, receiver, self.token):
                 # 2. Abrir ventana de verificación
